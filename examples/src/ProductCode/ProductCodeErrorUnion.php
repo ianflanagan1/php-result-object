@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\ResultObject\Examples\ProductCode;
+namespace IanFlanagan\PhpResultObject\Examples\ProductCode;
 
-use IanFlanagan\ResultObject\ResultErrorInterface;
+use IanFlanagan\PhpResultObject\ResultErrorInterface;
 
 /**
  * @phpstan-sealed BlankProductCode|MalformedProductCode

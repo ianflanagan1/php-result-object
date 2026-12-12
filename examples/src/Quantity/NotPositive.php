@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\ResultObject\Examples\Quantity;
+namespace IanFlanagan\PhpResultObject\Examples\Quantity;
 
 final readonly class NotPositive implements QuantityErrorUnion
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\ResultObject\Examples\ProductCode;
+namespace IanFlanagan\PhpResultObject\Examples\ProductCode;
 
 final readonly class BlankProductCode implements ProductCodeErrorUnion
 {

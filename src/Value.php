@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\ResultObject;
+namespace IanFlanagan\PhpResultObject;
 
 /**
  * Marks a type as a value: a value object, a sealed union or an error type, whose public

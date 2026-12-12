@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\ResultObject\Examples\Quantity;
+namespace IanFlanagan\PhpResultObject\Examples\Quantity;
 
-use IanFlanagan\ResultObject\ResultErrorInterface;
+use IanFlanagan\PhpResultObject\ResultErrorInterface;
 
 /**
  * @phpstan-sealed NotAWholeNumber|NotPositive

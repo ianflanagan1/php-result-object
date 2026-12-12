@@ -3,10 +3,10 @@
 
 declare(strict_types=1);
 
-use IanFlanagan\ResultObject\Examples\ProductCode\BlankProductCode;
-use IanFlanagan\ResultObject\Examples\ProductCode\MalformedProductCode;
-use IanFlanagan\ResultObject\Examples\ProductCode\ProductCode;
-use IanFlanagan\ResultObject\Results;
+use IanFlanagan\PhpResultObject\Examples\ProductCode\BlankProductCode;
+use IanFlanagan\PhpResultObject\Examples\ProductCode\MalformedProductCode;
+use IanFlanagan\PhpResultObject\Examples\ProductCode\ProductCode;
+use IanFlanagan\PhpResultObject\Results;
 
 require __DIR__.'/../../vendor/autoload.php';
 

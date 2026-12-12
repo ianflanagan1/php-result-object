@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\ResultObject\Examples\ProductCode;
+namespace IanFlanagan\PhpResultObject\Examples\ProductCode;
 
-use IanFlanagan\ResultObject\Failure;
-use IanFlanagan\ResultObject\ResultUnion;
-use IanFlanagan\ResultObject\Success;
-use IanFlanagan\ResultObject\Value;
+use IanFlanagan\PhpResultObject\Failure;
+use IanFlanagan\PhpResultObject\ResultUnion;
+use IanFlanagan\PhpResultObject\Success;
+use IanFlanagan\PhpResultObject\Value;
 
 final readonly class ProductCode implements Value
 {

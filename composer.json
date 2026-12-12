@@ -1,5 +1,5 @@
 {
-    "name": "ianflanagan1/result-object",
+    "name": "ianflanagan1/php-result-object",
     "description": "Result object",
     "type": "library",
     "license": "proprietary",
@@ -11,12 +11,12 @@
     },
     "autoload": {
         "psr-4": {
-            "IanFlanagan\\ResultObject\\": "src/"
+            "IanFlanagan\\PhpResultObject\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\ResultObject\\Examples\\": "examples/src/"
+            "IanFlanagan\\PhpResultObject\\Examples\\": "examples/src/"
         }
     },
     "config": {
