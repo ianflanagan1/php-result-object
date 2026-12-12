@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace IanFlanagan\ResultObject\Examples\ProductCode;
+
+final readonly class MalformedProductCode implements ProductCodeErrorUnion
+{
+    private function __construct(public string $input) {}
+
+    public static function fromInput(string $input): self
+    {
+        return new self($input);
+    }
+}

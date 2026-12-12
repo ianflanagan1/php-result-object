@@ -1,0 +1,30 @@
+version: '3'
+
+tasks:
+  setup:
+    desc: Install dependencies from the lockfile
+    cmds:
+      - 'composer install --no-interaction'
+
+  check:
+    desc: composer.json and PHPStan
+    cmds:
+      - 'composer validate --strict'
+      - 'vendor/bin/phpstan analyse --no-progress'
+
+  parse-quantity:
+    desc: 'Parse the quantity given after --: task parse-quantity -- <quantity>'
+    cmds:
+      - 'examples/bin/parse-quantity {{.CLI_ARGS}}'
+
+  parse-product-code:
+    desc: 'Parse the product code given after --: task parse-product-code -- <code>'
+    cmds:
+      - 'examples/bin/parse-product-code {{.CLI_ARGS}}'
+
+  lint-file:
+    desc: 'Analyse the PHP files given after --: task lint-file -- <file>...'
+    vars:
+      PHP_FILES: '{{range .CLI_ARGS_LIST}}{{if or (hasSuffix ".php" .) (hasPrefix "examples/bin/" .)}}{{shellQuote .}} {{end}}{{end}}'
+    cmds:
+      - '{{if .PHP_FILES}}vendor/bin/phpstan analyse --no-progress {{.PHP_FILES}}{{end}}'

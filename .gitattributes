@@ -1,0 +1,12 @@
+# Composer installs a tagged release from the archive git builds, which leaves out every path
+# marked export-ignore. Users get src/, composer.json and the docs; the examples and the
+# development tooling stay in the repository.
+/examples        export-ignore
+/devbox.d        export-ignore
+/devbox.json     export-ignore
+/devbox.lock     export-ignore
+/Taskfile.yml    export-ignore
+/phpstan.neon    export-ignore
+/composer.lock   export-ignore
+/.gitattributes  export-ignore
+/.gitignore      export-ignore

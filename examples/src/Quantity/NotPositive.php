@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace IanFlanagan\ResultObject\Examples\Quantity;
+
+final readonly class NotPositive implements QuantityErrorUnion
+{
+    private function __construct(public int $units) {}
+
+    public static function fromUnits(int $units): self
+    {
+        return new self($units);
+    }
+}
