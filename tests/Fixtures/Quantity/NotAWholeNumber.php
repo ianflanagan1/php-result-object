@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpResultObject\Examples\Quantity;
+namespace IanFlanagan\PhpResultObject\Tests\Fixtures\Quantity;
 
 final readonly class NotAWholeNumber implements QuantityErrorUnion
 {

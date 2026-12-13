@@ -1,7 +1,7 @@
 # Composer installs a tagged release from the archive git builds, which leaves out every path
-# marked export-ignore. Users get src/, composer.json and the docs; the examples and the
+# marked export-ignore. Users get src/, composer.json and the docs; the tests and the
 # development tooling stay in the repository.
-/examples        export-ignore
+/tests           export-ignore
 /devbox.d        export-ignore
 /devbox.json     export-ignore
 /devbox.lock     export-ignore

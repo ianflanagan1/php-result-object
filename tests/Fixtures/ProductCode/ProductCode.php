@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpResultObject\Examples\ProductCode;
+namespace IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode;
 
 use IanFlanagan\PhpResultObject\Failure;
 use IanFlanagan\PhpResultObject\ResultUnion;

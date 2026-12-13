@@ -16,7 +16,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\PhpResultObject\\Examples\\": "examples/src/"
+            "IanFlanagan\\PhpResultObject\\Tests\\": "tests/"
         }
     },
     "config": {

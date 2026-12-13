@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpResultObject\Examples\Quantity;
+namespace IanFlanagan\PhpResultObject\Tests\Fixtures\Quantity;
 
 use IanFlanagan\PhpResultObject\Failure;
 use IanFlanagan\PhpResultObject\ResultUnion;
