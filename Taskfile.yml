@@ -7,10 +7,11 @@ tasks:
       - 'composer install --no-interaction'
 
   check:
-    desc: composer.json and PHPStan
+    desc: composer.json, PHPStan and the tests
     cmds:
       - 'composer validate --strict'
       - 'vendor/bin/phpstan analyse --no-progress'
+      - 'vendor/bin/phpunit --bootstrap vendor/autoload.php --fail-on-all-issues tests'
 
   lint-file:
     desc: 'Analyse the PHP files given after --: task lint-file -- <file>...'
