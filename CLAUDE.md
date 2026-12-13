@@ -52,7 +52,7 @@ into `vendor/`: a change to the preset takes effect here at once.
 
 Parallel agent sessions each work in a slot of the agent worktree pool
 (`task agent:start`; see `~/projects/agent-worktrees/README.md`), configured by
-`.agent-worktrees.toml`. A slot is at `~/agent-worktrees/php-result-object/slot-NN`,
+`.agent-worktrees.toml`. A slot is at `~/agent-worktrees/php/php-result-object/slot-NN`,
 so a path to anything outside the repository must not be relative:
 `devbox.json` and `composer.json` both name the preset through `$HOME`, and each slot installs its own `vendor/` from `composer.lock`.
 
