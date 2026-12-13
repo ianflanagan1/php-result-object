@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpResultObject\Tests;
+namespace IanFlanagan\PhpResultObject\Tests\Core;
 
-use IanFlanagan\PhpResultObject\Results;
-use IanFlanagan\PhpResultObject\ResultUnion;
+use IanFlanagan\PhpResultObject\Core\Results;
+use IanFlanagan\PhpResultObject\Core\ResultUnion;
 use IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode\BlankProductCode;
 use IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode\MalformedProductCode;
 use IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode\ProductCode;

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpResultObject\Tests;
+namespace IanFlanagan\PhpResultObject\Tests\Core;
 
-use IanFlanagan\PhpResultObject\Failure;
+use IanFlanagan\PhpResultObject\Core\Failure;
 use IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode\BlankProductCode;
 use IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode\MalformedProductCode;
 use IanFlanagan\PhpResultObject\Tests\Fixtures\Quantity\NotPositive;

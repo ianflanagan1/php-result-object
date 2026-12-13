@@ -11,11 +11,11 @@ A Result object for PHP. A function that can fail returns a `ResultUnion<T, E>`:
 | `Value` | The interface that marks a type as a value; results and errors are values |
 
 ```php
-use IanFlanagan\PhpResultObject\Failure;
-use IanFlanagan\PhpResultObject\Results;
-use IanFlanagan\PhpResultObject\ResultUnion;
-use IanFlanagan\PhpResultObject\Success;
-use IanFlanagan\PhpResultObject\Value;
+use IanFlanagan\PhpResultObject\Core\Failure;
+use IanFlanagan\PhpResultObject\Core\Results;
+use IanFlanagan\PhpResultObject\Core\ResultUnion;
+use IanFlanagan\PhpResultObject\Core\Success;
+use IanFlanagan\PhpResultObject\Core\Value;
 
 final readonly class Quantity implements Value
 {

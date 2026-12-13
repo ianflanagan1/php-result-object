@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpResultObject;
+namespace IanFlanagan\PhpResultObject\Core;
 
 /**
  * Marks a type as one a Failure may carry, so that no string, boolean or caught exception is
