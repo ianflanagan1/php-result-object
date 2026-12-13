@@ -9,4 +9,6 @@ use IanFlanagan\PhpResultObject\ResultErrorInterface;
 /**
  * @phpstan-sealed BlankProductCode|MalformedProductCode
  */
-interface ProductCodeErrorUnion extends ResultErrorInterface {}
+interface ProductCodeErrorUnion extends ResultErrorInterface
+{
+}

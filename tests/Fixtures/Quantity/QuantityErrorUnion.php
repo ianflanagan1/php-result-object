@@ -9,4 +9,6 @@ use IanFlanagan\PhpResultObject\ResultErrorInterface;
 /**
  * @phpstan-sealed NotAWholeNumber|NotPositive
  */
-interface QuantityErrorUnion extends ResultErrorInterface {}
+interface QuantityErrorUnion extends ResultErrorInterface
+{
+}

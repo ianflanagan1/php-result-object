@@ -8,15 +8,18 @@ use IanFlanagan\PhpResultObject\Failure;
 use IanFlanagan\PhpResultObject\ResultUnion;
 use IanFlanagan\PhpResultObject\Success;
 use IanFlanagan\PhpResultObject\Value;
+use NoDiscard;
 
 final readonly class Quantity implements Value
 {
-    private function __construct(public int $units) {}
+    private function __construct(public int $units)
+    {
+    }
 
     /**
      * @return ResultUnion<self, QuantityErrorUnion>
      */
-    #[\NoDiscard]
+    #[NoDiscard]
     public static function parse(string $input): ResultUnion
     {
         if (preg_match('/^-?\d+$/', $input) !== 1) {

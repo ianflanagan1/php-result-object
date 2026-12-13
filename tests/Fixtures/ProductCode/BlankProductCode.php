@@ -6,10 +6,12 @@ namespace IanFlanagan\PhpResultObject\Tests\Fixtures\ProductCode;
 
 final readonly class BlankProductCode implements ProductCodeErrorUnion
 {
-    private function __construct() {}
+    private function __construct()
+    {
+    }
 
     public static function create(): self
     {
-        return new self;
+        return new self();
     }
 }

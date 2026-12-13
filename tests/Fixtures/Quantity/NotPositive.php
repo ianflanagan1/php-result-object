@@ -6,7 +6,9 @@ namespace IanFlanagan\PhpResultObject\Tests\Fixtures\Quantity;
 
 final readonly class NotPositive implements QuantityErrorUnion
 {
-    private function __construct(public int $units) {}
+    private function __construct(public int $units)
+    {
+    }
 
     public static function fromUnits(int $units): self
     {

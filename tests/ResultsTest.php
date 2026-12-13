@@ -20,8 +20,8 @@ final class ResultsTest extends TestCase
 
     public function test_a_success_holding_null_or_false_is_a_success(): void
     {
-        $this->assertTrue(Results::isSuccess($this->either(Success::of(null))));
-        $this->assertTrue(Results::isSuccess($this->either(Success::of(false))));
+        $this->assertTrue(Results::isSuccess($this->either(Success::of(value: null))));
+        $this->assertTrue(Results::isSuccess($this->either(Success::of(value: false))));
     }
 
     public function test_a_failure_is_no_success(): void

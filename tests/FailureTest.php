@@ -15,7 +15,7 @@ final class FailureTest extends TestCase
     public function test_a_failure_holds_the_error_it_was_made_with(): void
     {
         $this->assertSame('abc', Failure::of(MalformedProductCode::fromInput('abc'))->error->input);
-        $this->assertSame(-2, Failure::of(NotPositive::fromUnits(-2))->error->units);
+        $this->assertSame(-2, Failure::of(NotPositive::fromUnits(units: -2))->error->units);
     }
 
     public function test_a_failure_may_hold_an_error_that_carries_nothing(): void

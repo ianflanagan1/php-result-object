@@ -14,7 +14,7 @@ final class SuccessTest extends TestCase
     public function test_a_success_holds_the_value_it_was_made_with(): void
     {
         $this->assertSame('a1', Success::of('a1')->value);
-        $this->assertSame(42, Success::of(42)->value);
+        $this->assertSame(42, Success::of(value: 42)->value);
         $this->assertSame(['x' => 1, 'y' => 2], Success::of(['x' => 1, 'y' => 2])->value);
     }
 

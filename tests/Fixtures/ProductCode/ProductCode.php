@@ -8,15 +8,18 @@ use IanFlanagan\PhpResultObject\Failure;
 use IanFlanagan\PhpResultObject\ResultUnion;
 use IanFlanagan\PhpResultObject\Success;
 use IanFlanagan\PhpResultObject\Value;
+use NoDiscard;
 
 final readonly class ProductCode implements Value
 {
-    private function __construct(public string $code) {}
+    private function __construct(public string $code)
+    {
+    }
 
     /**
      * @return ResultUnion<self, ProductCodeErrorUnion>
      */
-    #[\NoDiscard]
+    #[NoDiscard]
     public static function parse(string $input): ResultUnion
     {
         if ($input === '') {

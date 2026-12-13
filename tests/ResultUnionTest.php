@@ -33,7 +33,7 @@ final class ResultUnionTest extends TestCase
 
     public function test_a_caller_tells_apart_each_error_of_the_family_by_matching_on_it(): void
     {
-        $this->assertSame('no product code was given', $this->describeProductCode(ProductCode::parse('')));
+        $this->assertSame('no product code was given', $this->describeProductCode(ProductCode::parse(input: '')));
         $this->assertSame(
             '"abc-1234" is not three capital letters, a hyphen and four digits',
             $this->describeProductCode(ProductCode::parse('abc-1234')),

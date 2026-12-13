@@ -6,7 +6,9 @@ namespace IanFlanagan\PhpResultObject\Tests\Fixtures\Quantity;
 
 final readonly class NotAWholeNumber implements QuantityErrorUnion
 {
-    private function __construct(public string $input) {}
+    private function __construct(public string $input)
+    {
+    }
 
     public static function fromInput(string $input): self
     {

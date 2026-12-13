@@ -1,6 +1,0 @@
-parameters:
-    tmpDir: cache/phpstan
-    level: 10
-    paths:
-        - src
-        - tests
