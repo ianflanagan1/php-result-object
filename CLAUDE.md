@@ -50,12 +50,12 @@ into `vendor/`: a change to the preset takes effect here at once.
 - `tests/Core/`: one test file for each of `Results`, `Success`, `Failure`, `ResultUnion` and `Value`, and in `tests/Fixtures/` the value objects and error unions they are built on (`ProductCode`, `Quantity`). Tests find a success with `Results::isSuccess()`, and compare the scalars a value holds with `assertSame()`: this package has no shared equality function, so they never compare two objects
 
 Parallel agent sessions each work in a slot of the agent worktree pool
-(`task agent:start`; see `~/projects/agent-worktrees/README.md`), configured by
+(`task agent:start`; see `~/projects/go/agent-worktrees/README.md`), configured by
 `.agent-worktrees.toml`. A slot is at `~/agent-worktrees/php/php-result-object/slot-NN`,
 so a path to anything outside the repository must not be relative:
 `devbox.json` and `composer.json` both name the preset through `$HOME`, and each slot installs its own `vendor/` from `composer.lock`.
 
-@~/projects/agent-worktrees/AGENT.md
+@~/projects/go/agent-worktrees/AGENT.md
 
 ## Depends on a repository being phased out
 
