@@ -56,3 +56,7 @@ so a path to anything outside the repository must not be relative:
 `devbox.json` and `composer.json` both name the preset through `$HOME`, and each slot installs its own `vendor/` from `composer.lock`.
 
 @~/projects/agent-worktrees/AGENT.md
+
+## Depends on a repository being phased out
+
+php-ianf-strict-baseline is being phased out, replaced by the PHP preset. This project still depends on it through the preset: `lint` runs `php-ianf-strict-baseline verify`, PHPStan runs its rules, and `composer.json` lists its GitHub repository, which Composer needs to install it. When its rules move into the preset or a package of their own, drop the repository entry here and follow the preset's new release.
