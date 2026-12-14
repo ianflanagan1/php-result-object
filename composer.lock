@@ -503,12 +503,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ianflanagan1/php-ianf-strict-baseline.git",
-                "reference": "298febef7d91ed3c2fcacd2434142cc7a6084739"
+                "reference": "cea694530ebad79a5e3e8964bef9d02fd40f76d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ianflanagan1/php-ianf-strict-baseline/zipball/298febef7d91ed3c2fcacd2434142cc7a6084739",
-                "reference": "298febef7d91ed3c2fcacd2434142cc7a6084739",
+                "url": "https://api.github.com/repos/ianflanagan1/php-ianf-strict-baseline/zipball/cea694530ebad79a5e3e8964bef9d02fd40f76d2",
+                "reference": "cea694530ebad79a5e3e8964bef9d02fd40f76d2",
                 "shasum": ""
             },
             "require": {
@@ -564,7 +564,7 @@
                 "source": "https://github.com/ianflanagan1/php-ianf-strict-baseline/tree/main",
                 "issues": "https://github.com/ianflanagan1/php-ianf-strict-baseline/issues"
             },
-            "time": "2026-12-12T07:03:02+00:00"
+            "time": "2026-12-13T21:18:46+00:00"
         },
         {
             "name": "ianflanagan1/php-preset-ianf-strict-2",
@@ -572,7 +572,7 @@
             "dist": {
                 "type": "path",
                 "url": "/Users/ian/projects/php/presets/php-preset-ianf-strict-2",
-                "reference": "f6349c189770b5123d91361d9c621f010826ff7a"
+                "reference": "a8a9d43207651ef3126581463469538c91016f52"
             },
             "require": {
                 "deptrac/deptrac": "4.7.3",
@@ -2937,27 +2937,27 @@
         },
         {
             "name": "sebastian/comparator",
-            "version": "7.1.8",
+            "version": "7.1.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/comparator.git",
-                "reference": "7c65c1e79836812819705b473a90c12399542485"
+                "reference": "a5d42267255c15dd3a5367f4340d7fc6b240bdec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/7c65c1e79836812819705b473a90c12399542485",
-                "reference": "7c65c1e79836812819705b473a90c12399542485",
+                "url": "https://api.github.com/repos/sebastianbergmann/comparator/zipball/a5d42267255c15dd3a5367f4340d7fc6b240bdec",
+                "reference": "a5d42267255c15dd3a5367f4340d7fc6b240bdec",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
                 "ext-mbstring": "*",
                 "php": ">=8.3",
-                "sebastian/diff": "^7.0",
+                "sebastian/diff": "^7.0.1",
                 "sebastian/exporter": "^7.0.3"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.25"
+                "phpunit/phpunit": "^12.5.48"
             },
             "suggest": {
                 "ext-bcmath": "For comparing BcMath\\Number objects"
@@ -3005,7 +3005,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/comparator/issues",
                 "security": "https://github.com/sebastianbergmann/comparator/security/policy",
-                "source": "https://github.com/sebastianbergmann/comparator/tree/7.1.8"
+                "source": "https://github.com/sebastianbergmann/comparator/tree/7.1.9"
             },
             "funding": [
                 {
@@ -3019,13 +3019,9 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/comparator",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-05-21T04:45:25+00:00"
+            "time": "2026-12-14T09:35:54+00:00"
         },
         {
             "name": "sebastian/complexity",
